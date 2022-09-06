@@ -1,4 +1,5 @@
-Welcome to the wiki for Pieter ten Velde's graduation intership! \\
+Welcome to the wiki for Pieter ten Velde's graduation intership!
+
 In this Project a modular router will be designed and created. Along the months this page will be edited with more information.
 
 Planning:
