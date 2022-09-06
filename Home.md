@@ -7,3 +7,9 @@ Planning:
 
 Plan of approach:
 [Plan_of_approach.pdf](https://github.com/Pietertv/Crownstone_graduation_internship_Pieter_ten_Velde/files/9494277/Plan_van_aanpak_afstudeerstage.pdf)
+
+
+
+Information about Pieter
+Email: tenveldepieter@gmail.com
+Linkedin: https://www.linkedin.com/in/pieter-ten-velde-68649819b/
