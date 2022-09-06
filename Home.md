@@ -1,4 +1,5 @@
-Welcome to the Crownstone_graduation_internship_Pieter_ten_Velde wiki!
+Welcome to the wiki for Pieter ten Velde's graduation intership!
+In this Project a modular router will be designed and created. Along the months this page will be edited with more information.
 
 Planning:
 [Planning.xlsx](https://github.com/Pietertv/Crownstone_graduation_internship_Pieter_ten_Velde/files/9494275/Planning.xlsx)
