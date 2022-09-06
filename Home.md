@@ -11,5 +11,7 @@ Plan of approach:
 
 
 Information about Pieter
+
 Email: tenveldepieter@gmail.com
+
 Linkedin: https://www.linkedin.com/in/pieter-ten-velde-68649819b/
